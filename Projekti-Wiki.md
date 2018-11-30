@@ -1,5 +1,5 @@
 1. Selle lehe eesmärk on tutvustada inimestele, millised unikaalsed ja imelikud asjad ümbritsevad meid meie maakeral. Veebileht on loodud ka inimestele, kellele meeldib reisida ja nautida looduse omapärasust.
-2. Tiimiliikmeteks on Anastassia Gorškova, Artjom Rattik ja Julia Butsenko.
+2. Tiimiliikmeteks on Anastassia Gorškova (Feigsen), Artjom Rattik(ArtyomRattik) ja Julia Butsenko(juullia).
 3. Anastassia vastutas HTML'i koodi kirjutamise, teksti leidmise eest, Julia vastutas CSS'i koodi eest ja Artjom vastutas JavaScript'i koodi kirjutamise ja piltide leidmise eest.
 4. Peamiseks raskuseks oli Git'i kasutamine, kuid nüüd saame juba selle kasutamisest natuke rohkem aru. Slideshow'i loomine pealeheküljel oli ka päris aeganõudev asjaks, peamiselt JavaScript'i tõttu, praegu on jäänud probleem selle slideshow'i korraliku töötamisega, mis tekkib millegipärast ainult ülikooli serveris.
 Õppisime palju uut näiteks HTML'i, CSS'i ja JavaScript'i keele üldise kasutamise, saime teada ka palju informatsiooni blogis kirjutatud kohtadest.
